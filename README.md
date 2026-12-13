@@ -1,9 +1,11 @@
-<h1 align="center">Hey <img src="src/hand.gif" height=32px>, I'm Sayyed Haaris</h1>
+<!-- <h1 align="center">Hey <img src="src/hand.gif" height=32px>, I'm Sayyed Haaris</h1> -->
 <!-- <h2 align="center">Learning and Exploring.</h2> -->
 
 <div align="center">
-<img src="src/github.gif" alt="banner gif">
+<img src="src/banner.png" alt="banner png" width="90%"/>
 </div>
+
+
 
 
 <!-- <p align="center">
@@ -18,3 +20,6 @@
   
 <img width="100%" src="src/ship-pipeline.svg" alt="Animated CI/CD pipeline: git push, lint, typecheck, test, build, deploy, live" />
 </div>
+<!-- <div align="center">
+<img src="src/github.gif" alt="banner gif">
+</div> -->
