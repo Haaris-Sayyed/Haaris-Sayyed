@@ -2,7 +2,7 @@
 <!-- <h2 align="center">Learning and Exploring.</h2> -->
 
 <div align="center">
-<img src="src/github.gif" alt="banner gif"  width="100%"/>
+<img src="src/github.gif" alt="banner gif">
 </div>
 
 
@@ -11,7 +11,6 @@
 </p> -->
 
 <div align="center">
-<img src="src/github.gif" alt="banner gif"  width="100%"/>
   
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:3FB950,100:0D1117&height=2&section=header" width="100%"/>
   
